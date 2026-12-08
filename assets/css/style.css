@@ -166,3 +166,7 @@ main { padding: 44px 0 64px; }
   .day.today { animation: pop 0.5s ease-out 0.2s both; }
   @keyframes pop { from { transform: scale(0.9); opacity: 0.4; } to { transform: none; opacity: 1; } }
 }
+
+/* Live online form */
+.form-live { margin-top: 30px; background: var(--paper); border-top: 4px solid var(--steel); padding: 24px 24px 8px; }
+@media (max-width: 760px) { .form-live { padding: 16px 12px 4px; } }
