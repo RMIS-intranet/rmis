@@ -171,5 +171,6 @@ main { padding: 44px 0 64px; }
 .form-live { margin-top: 30px; background: var(--paper); border-top: 4px solid var(--steel); padding: 24px 24px 8px; }
 @media (max-width: 760px) { .form-live { padding: 16px 12px 4px; } }
 /* The page already shows the form's title, so hide Cognito's copy of it */
-.form-live .cog-header { display: none; }
+.form-live form h1,
+.form-live form h1 + * { display: none; }
 .form-live .cog-cognito { max-width: none; }
